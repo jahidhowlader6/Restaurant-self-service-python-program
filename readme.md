@@ -2,8 +2,6 @@
 
 A simple Python program that works like a fast-food self-service ordering screen in the terminal. You can pick Dine-In or Takeaway, browse the menu, add or remove items, check your total, and save finished orders to a text file.
 
-I made this for my B100 Introduction to Computer Programming with Python project.
-
 ## How to Run It
 
 You just need Python 3 installed.
