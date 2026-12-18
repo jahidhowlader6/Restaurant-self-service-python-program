@@ -14,7 +14,7 @@ You just need Python 3 installed.
    ```bash
    python main.py
    ```
-   (If `python` doesn't work on your computer, try `python3 main.py`.)
+   (If python doesn't work on your computer, try python3 main.py.)
 
 No extra libraries are needed. When you finish an order, the program automatically creates `orders.txt` in the same folder to keep track of past orders.
 
@@ -53,12 +53,12 @@ Order done! Next customer:
 * Add food items (if you add the same item again, it updates the quantity instead of making a duplicate line)
 * Remove items from your cart by ID
 * View your current order and total price
-* Save completed orders to `orders.txt` and view past orders later
+* Save completed orders to orders.txt and view past orders later
 * Basic error handling so typing letters instead of numbers (or checking history before any order is saved) doesn't crash the program
 
 ## Files
 
-* `menu.py` - sets up the `MenuItem` and `Menu` classes and holds the starter food list
-* `order.py` - has the `OrderItem` and `Order` classes for managing the cart and calculating totals
-* `kiosk.py` - contains the `Kiosk` class that connects everything and handles reading/writing `orders.txt`
-* `main.py` - runs the menu screen and main loop
+* menu.py - sets up the MenuItem and Menu classes and holds the starter food list
+* order.py - has the OrderItem and Order classes for managing the cart and calculating totals
+* kiosk.py - contains the Kiosk class that connects everything and handles reading/writing orders.txt
+* main.py - runs the menu screen and main loop
